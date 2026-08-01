@@ -1,14 +1,13 @@
 # Bangla Handwritten Upazila–District Pair Name Recognition Using Ensemble Learning
 
-This project recognizes handwritten Bangla Upazila–District pair names using an ensemble deep learning approach. It combines Vision Transformer (ViT) and ConvNeXt models with Weighted Soft Voting to improve recognition accuracy.
+This project recognizes handwritten Bangla Upazila–District pair names using an ensemble deep learning model. It combines Vision Transformer (ViT) and ConvNeXt with Weighted Soft Voting for accurate prediction.
 
 ## Features
 
-- Handwritten Bangla text recognition
-- Ensemble learning (ViT + ConvNeXt)
-- Weighted Soft Voting
+- Handwritten Bangla recognition
+- Ensemble Learning (ViT + ConvNeXt)
 - Image preprocessing
-- High classification accuracy
+- High prediction accuracy
 
 ## Technologies
 
@@ -16,20 +15,11 @@ This project recognizes handwritten Bangla Upazila–District pair names using a
 - PyTorch
 - OpenCV
 - NumPy
-- Pillow
 - Streamlit
 
-## Run Locally
+## Live Demo
 
-```bash
-git clone https://github.com/yonduvee/Bangla-Handwritten-Upazila-District-Pair-Name-Recognition-Using-Ensemble-Learning.git
-
-cd Bangla-Handwritten-Upazila-District-Pair-Name-Recognition-Using-Ensemble-Learning
-
-pip install -r requirements.txt
-
-streamlit run app.py
-```
+https://bangla-upazila-recognizer-kdbt3er8vw5zgdmzkjybu7.streamlit.app
 
 ## Author
 
